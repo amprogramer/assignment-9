@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookmarker</title>
+    <link
+      rel="stylesheet"
+      href="./font awesome/fontawesome-free-7.0.1-web/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=PT+Sans+Caption:wght@400;700&family=Pacifico&family=Righteous&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link rel="icon" href="./images/icon1.png" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <main class="container">
+      <div class="content">
+        <header class="d-flex justify-content-center text-white py-4 mt-5">
+          <h1
+            class="myheader position-relative animate__animated animate__bounce animate__infinite"
+          >
+            Bookmarker
+          </h1>
+        </header>
+        <hr class="border border-white" />
+        <section>
+          <div class="sec-cont">
+            <header>
+              <div class="sec-header d-flex justify-content-center py-3">
+                <h2 class="grad-header">
+                  <i class="fa-solid fa-bookmark"></i>Bookmark your favorite
+                  sites<i class="fa-solid fa-bookmark"></i>
+                </h2>
+              </div>
+            </header>
+            <div>
+              <form class="in-name d-flex flex-column">
+                <label class="text-white my-3" for="markName"
+                  ><i class="fa-solid me-2 fa-book-bookmark"></i>Site
+                  Name</label
+                >
+                <input
+                  placeholder="Bookmark Name"
+                  minlength="3"
+                  id="markName"
+                  class="input border-0 rounded-pill text-white"
+                  name="markName"
+                  type="text"
+                />
+              </form>
+              <div class="in-url d-flex flex-column">
+                <label class="text-white my-3" for="markURL"
+                  ><i class="fa-solid me-2 fa-link"></i>Site URL</label
+                >
+                <input
+                  placeholder="Website URL"
+                  id="markURL"
+                  class="input border-0 rounded-pill text-white"
+                  name="markURL"
+                  type="url"
+                />
+              </div>
+              <div class="in-save my-4 pb-2 d-flex justify-content-center">
+                <button
+                  onclick="createMark()"
+                  type="button"
+                  class="save text-white border-0 rounded-pill w-25 px-2 py-1 fs-5"
+                >
+                  <i class="fa-solid fa-bookmark"></i> Save
+                </button>
+              </div>
+            </div>
+          </div>
+        </section>
+        <hr class="border border-white" />
+        <section>
+          <table class="table table-dark text-center">
+            <thead id="thead">
+              <tr>
+                <th scope="col">Index</th>
+                <th scope="col">Website Name</th>
+                <th scope="col">Visit</th>
+                <th scope="col">Delete</th>
+              </tr>
+            </thead>
+            <tbody id="tbody"></tbody>
+          </table>
+        </section>
+      </div>
+    </main>
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+  </body>
+</html>
